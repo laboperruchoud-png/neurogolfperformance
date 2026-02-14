@@ -127,7 +127,12 @@
 - **Yilmaz et al. (2024)** — "Effects of proprioceptive training on sports performance: a systematic review" — *BMC Sports Science* — L'entraînement proprioceptif améliore +46% la proprioception et +45% la motricité. Les programmes actifs sont les plus efficaces. [PubMed](https://pubmed.ncbi.nlm.nih.gov/38965588/)
 - **Antohe et al. (2024)** — "Effects of Myofascial Release Techniques on Joint ROM: Meta-Analysis of RCTs" — *Sports (Basel)* — La libération myofasciale améliore l'amplitude articulaire (ES=0.48). Le foam rolling >90s par groupe musculaire = effet significatif. [PubMed](https://pubmed.ncbi.nlm.nih.gov/38787001/)
 
-**Statut recherche :** 🔄 EN COURS (2 études trouvées — aucune méta-analyse directe fascia↔proprioception en sport, domaine émergent)
+*Neurobiologie du fascia :*
+- **Schleip, R. (2003)** — "Fascial plasticity — a new neurobiological explanation: Part 1" — *J. Bodywork and Movement Therapies*, 7(1), 11-19 — Le fascia est densément innervé par des mécanorécepteurs (Pacini, Ruffini, Golgi). ~80% des afférences fasciales sont des terminaisons libres jouant un rôle majeur en proprioception et intéroception. La stimulation diminue le tonus sympathique.
+- **Stecco, C. et al. (2008)** — "Histological study of the deep fasciae of the limbs" — *J. Bodywork and Movement Therapies*, 12(3), 225-230 — Analyse histologique de 72 spécimens : le fascia profond contient des terminaisons nerveuses (Ruffini, Pacini), établissant sa capacité proprioceptive comme organe sensoriel étendu.
+- **Schleip, R. & Müller, D.G. (2013)** — "Training principles for fascial connective tissues" — *J. Bodywork and Movement Therapies*, 17(1), 103-115 — Principes d'entraînement fascial : rebond élastique, contre-mouvement, affinement proprioceptif. Réseau fascial plus résilient en 6-24 mois. Application directe au golf.
+
+**Statut recherche :** 🔄 EN COURS (5 études — fascia comme organe sensoriel bien documenté, pas de méta-analyse directe fascia↔sport)
 
 ---
 
@@ -165,7 +170,12 @@
 - `Module 1 Adaptabilité & Attitude` — Rôle de l'amygdale, corrélation posture-hormones (Amy Cuddy : power pose → cortisol ↓)
 - `Neurosciences Surf → Golf` — Corrélation : gestion adrénaline surf = gestion pression compétition golf
 
-**Statut recherche :** ⬜ À FAIRE
+**🔬 Études scientifiques clés :**
+- **Smith, A.M., Adler, C.H., Crews, D. et al. (2003)** — "The 'yips' in golf: A continuum between a focal dystonia and choking" — *Sports Medicine*, 33(1), 13-31 — Étude Mayo Clinic : les yips = continuum entre dystonie focale (ganglions de la base) et choking (anxiété). La pathophysiologie implique une détérioration des voies motrices (amygdale) exacerbée au-delà d'un seuil de stress.
+- **Mobbs, D. et al. (2015)** — "The ecology of human fear: Survival optimization and the nervous system" — *Frontiers in Neuroscience*, 9, 55 — Modèle Survival Optimization System (SOS) : menace distale = cortex préfrontal actif ; menace proximale = bascule vers le PAG (fight-flight-freeze). Directement pertinent pour la "paralysie" sous pression au golf.
+- **Nieuwenhuys, A. & Oudejans, R.R.D. (2012)** — "Anxiety and perceptual-motor performance" — *Psychological Research*, 76(6), 747-759 — Modèle intégratif : sous anxiété, l'amygdale détourne l'attention visuelle vers les stimuli de menace au détriment des indices pertinents pour la tâche, dégradant la précision.
+
+**Statut recherche :** 🔄 EN COURS (3 études — yips, peur et performance perceptivo-motrice sous anxiété)
 
 ---
 
@@ -205,7 +215,12 @@
 - **Kal et al. (2018)** — "Does implicit motor learning lead to greater automatization?" — *PLoS ONE* — Revue systématique : l'apprentissage implicite = automatisation supérieure, meilleure résistance à la pression et à la fatigue, moindre sollicitation de la mémoire de travail. L'enseignement explicite excessif fragilise le geste. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6124806/)
 - **Chen, Roig & Wright (2020)** — "Exercise Reduces Competition between Procedural and Declarative Memory Systems" — *eNeuro* — L'exercice cardio post-apprentissage protège la mémoire procédurale de l'interférence déclarative. Marcher sur le parcours > frapper des balles au range pour la consolidation. [PubMed](https://pubmed.ncbi.nlm.nih.gov/32616624/)
 
-**Statut recherche :** 🔄 EN COURS (2 études trouvées — apprentissage implicite vs explicite bien documenté)
+*Apprentissage implicite au golf :*
+- **⭐ Masters, R.S.W. (1992)** — "Knowledge, knerves and know-how: The role of explicit versus implicit knowledge in the breakdown of a complex motor skill under pressure" — *British J. Psychology*, 83(3), 343-358 — Étude fondatrice : les apprenants implicites maintiennent leur performance sous pression au putting ; le groupe explicite (savoir hippocampe-dépendant) subit un effondrement. Le passage mémoire explicite → procédurale protège contre le choking.
+- **Albouy, G. et al. (2013)** — "Interaction between hippocampal and striatal systems predicts subsequent consolidation of motor sequence memory" — *PLoS ONE*, 8(3), e59490 — fMRI : l'interaction compétitive hippocampe-striatum pendant l'entraînement prédit les gains de performance après sommeil. Le sommeil est essentiel pour transformer l'apprentissage fragile en mémoire motrice stable.
+- **Maxwell, J.P., Masters, R.S.W. & Eves, F.F. (2000)** — "From novice to no know-how: A longitudinal study of implicit motor learning" — *J. Sports Sciences*, 18(2), 111-120 — 3000 essais de golf putting : le groupe implicite rapporte significativement moins de règles verbalisables. L'apprentissage implicite construit directement une représentation procédurale robuste.
+
+**Statut recherche :** 🔄 EN COURS (5 études — apprentissage implicite vs explicite très bien documenté au golf)
 
 ---
 
@@ -241,7 +256,12 @@
 - **Cordeiro et al. (2017)** — "Physical exercise-induced fatigue: the role of serotonergic and dopaminergic systems" — *Brazilian J. Medical and Biological Research* — C'est le RATIO sérotonine/dopamine qui détermine la fatigue, pas un neurotransmetteur isolé. Ratio élevé = fatigue, arrêt. Ratio bas = motivation, performance. Explique l'effondrement des derniers trous. [PubMed](https://pubmed.ncbi.nlm.nih.gov/29069229/)
 - **Mondal et al. (2025)** — "The Testosterone:Cortisol Ratio — A Tool with Practical Use" — *Indian J. Endocrinology and Metabolism* — Un TCR libre < 0.35×10⁻³ ou chute >30% = récupération insuffisante, baisse de performance prévisible. Valide l'approche "moins c'est plus" du π58™. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12604835/)
 
-**Statut recherche :** 🔄 EN COURS (2 études — pas de méta-analyse spécifique, revues narratives solides)
+*Neurochimie de la fatigue et de la performance :*
+- **Meeusen, R. et al. (2006)** — "Central fatigue: the serotonin hypothesis and beyond" — *Sports Medicine*, 36(10), 881-909 — Revue fondatrice : c'est l'interaction entre systèmes neurotransmetteurs (ratio sérotonine/dopamine) qui détermine la fatigue, pas un seul système isolé. Crucial pour l'endurance mentale au golf.
+- **Roelands, B. & Meeusen, R. (2010)** — "Alterations in central fatigue by pharmacological manipulations of neurotransmitters" — *Sports Medicine*, 40(3), 229-246 — La manipulation de la dopamine améliore la performance ; la noradrénaline a des effets négatifs. Rôle central du système dopaminergique dans la motivation sur 4-5 heures de golf.
+- **Meeusen, R. & Roelands, B. (2018)** — "Fatigue: Is it all neurochemistry?" — *European J. Sport Science*, 18(1), 37-46 — Synthèse de 20 ans : dopamine et noradrénaline clés, mais la neurochimie seule ne suffit pas. Nécessité d'une approche intégrative pour le golf.
+
+**Statut recherche :** 🔄 EN COURS (5 études — neurochimie de la fatigue bien documentée, pas de méta-analyse spécifique sport)
 
 ---
 
@@ -271,7 +291,11 @@
 - **Clark & Mach (2016)** — "Exercise-induced stress behavior, gut-microbiota-brain axis and diet: a systematic review" — *J. Int. Soc. Sports Nutrition* — Le stress d'exercice active l'axe HPA, modifie le microbiote. Le microbiote = "organe endocrinien" produisant sérotonine, GABA, dopamine. Régimes pauvres en fibres réduisent la diversité microbienne. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5121944/)
 - **Xia et al. (2024)** — "Microbial Champions: The Influence of Gut Microbiota on Athletic Performance via the Gut-Brain Axis" — *Open Access J. Sports Medicine* — Les athlètes élite ont un microbiome distinct (Akkermansia, Faecalibacterium). Probiotiques + prébiotiques améliorent la récupération. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11651067/)
 
-**Statut recherche :** 🔄 EN COURS (2 études — domaine jeune, pas de méta-analyse spécifique, levier indirect mais réel)
+*Microbiote et performance :*
+- **Dohnalová, L. et al. (2022)** — "A microbiome-dependent gut-brain pathway regulates motivation for exercise" — *Nature*, 612(7941), 739-747 — Circuit intestin-cerveau microbiome-dépendant stimulant la signalisation dopaminergique. Des métabolites endocannabinoïdes de bactéries spécifiques élèvent la dopamine dans le striatum ventral. Lien direct microbiote-motivation-performance.
+- **Mohr, A.E. et al. (2020)** — "The athletic gut microbiota" — *J. International Society of Sports Nutrition*, 17(1), 24 — Les athlètes de haut niveau présentent une diversité microbienne accrue avec des implications pour la santé mentale et la gestion du stress. L'exercice promeut un microbiote optimisant la performance via l'axe intestin-cerveau.
+
+**Statut recherche :** 🔄 EN COURS (4 études dont 1 dans Nature — domaine jeune mais preuves croissantes du lien microbiote-motivation-performance)
 
 ---
 
@@ -304,7 +328,12 @@
 - **Zhang et al. (2022)** — "Perceptual anticipation: experts vs non-experts — meta-analysis" — *Frontiers in Psychology* — Méta-analyse 27 études : avantage massif des experts en précision (g=1.51) et temps de réaction (g=-0.91). L'expertise perceptive est un trait neurologique mesurable. [Frontiers](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.961960/full)
 - **Réf. complémentaire** : Dunn, Dalgleish & Lawrence (2006) — "The somatic marker hypothesis: a critical evaluation" — *Neuroscience & Biobehavioral Reviews* — Confirme que les signaux émotionnels corporels biaisent avantageusement les décisions rapides. Aucune étude spécifiquement dédiée aux marqueurs somatiques en sport = GAP de recherche. [PubMed](https://pubmed.ncbi.nlm.nih.gov/16197997/)
 
-**Statut recherche :** 🔄 EN COURS (3 études — anticipation bien documentée, marqueurs somatiques en sport = territoire vierge = opportunité π58™)
+*Marqueurs somatiques et décision experte :*
+- **⭐ Damasio, A.R. (1996)** — "The somatic marker hypothesis and the possible functions of the prefrontal cortex" — *Philosophical Transactions of the Royal Society B*, 351(1346), 1413-1420 — Article fondateur : les émotions via les "marqueurs somatiques" guident les décisions rapides. Le cortex préfrontal ventromédian traite ces signaux consciemment et inconsciemment. Le "feeling" du golfeur expert repose sur l'accumulation de marqueurs somatiques.
+- **Johnson, J.G. & Raab, M. (2003)** — "Take The First: Option-generation and resulting choices" — *Organizational Behavior and Human Decision Processes*, 91(2), 215-229 — Les experts sportifs génèrent moins d'options mais choisissent spontanément la meilleure (heuristique "Take The First"). Valide scientifiquement le "Self 2" de Gallwey : le premier instinct de l'expert surpasse l'analyse délibérée.
+- **Raab, M. & Johnson, J.G. (2007)** — "Expertise-based differences in search and option-generation strategies" — *J. Experimental Psychology: Applied*, 13(3), 158-170 — Les experts utilisent des processus intuitifs implicites (Système 1) plutôt qu'une analyse délibérée. Au golf : "faire confiance à son swing" produit des décisions motrices plus fiables.
+
+**Statut recherche :** 🔄 EN COURS (6 études — anticipation + marqueurs somatiques + décision experte bien documentés, GAP = étude spécifique marqueurs somatiques chez golfeurs)
 
 ---
 
@@ -337,7 +366,12 @@
 **🐻 Sources Bear de Raymond :**
 - `Script YouTube π58™` — "Je suis thérapeute EFT. Je travaille avec la théorie polyvagale depuis 7 ans."
 
-**Statut recherche :** ✅ Partiellement fait (voir études 68-71)
+**🔬 Études scientifiques clés :**
+- **⭐ Church, D., Yount, G. & Brooks, A.J. (2012)** — "The Effect of Emotional Freedom Techniques on Stress Biochemistry: A Randomized Controlled Trial" — *J. Nervous and Mental Disease*, 200(10), 891-896 — RCT sur 83 sujets : le groupe EFT montre une réduction du cortisol de 24,39% (p < 0,03). Anxiété -58%, dépression -49%. Lien direct tapping EFT → réduction cortisol.
+- **Stapleton, P. et al. (2020)** — "Reexamining the Effect of Emotional Freedom Techniques on Stress Biochemistry" — *Psychological Trauma*, 12(8), 869-877 — Réplication de Church 2012 : réduction du cortisol encore plus importante (-43,24%, p < 0,05). Renforce considérablement la validité de l'effet EFT sur la biochimie du stress.
+- **Bach, D. et al. (2019)** — "Clinical EFT Improves Multiple Physiological Markers of Health" — *J. Evidence-Based Integrative Medicine*, 24 — 203 participants : anxiété -40%, dépression -35%, TSPT -32%, douleur -57% (toutes p < 0,001). Biomarqueurs de stress (PA, FC) améliorés, confirmant l'action de l'EFT sur le SNA et l'axe HPA.
+
+**Statut recherche :** ✅ SOLIDE (3 études + études 68-71 du rapport principal — EFT = intervention la mieux documentée du π58™)
 
 ---
 
@@ -367,7 +401,11 @@
 - **⭐ Étude EMDR sur golfeuses (2023)** — "EMDR-Based Interventions for Athletic Traumas: A Case Study of Two Female Golfers" — *J. EMDR Practice and Research* — Étude de cas directe sur 2 golfeuses : l'EMDR a réduit l'anxiété compétitive, l'impact des événements est tombé à ZÉRO, la confiance a atteint le score maximal. [DOI](https://spj.science.org/doi/10.1891/EMDR-2022-0036)
 - ⚠️ PAS de méta-analyse EMDR sport — la littérature repose sur pilotes + cas. Résultats cohérents et prometteurs.
 
-**Statut recherche :** 🔄 EN COURS (2 études dont 1 directe sur golfeuses — niveau de preuve modéré mais très pertinent)
+*EMDR et yips/blocages au golf :*
+- **Bennett, J. et al. (2017)** — "Preliminary Evidence for the Treatment of Performance Blocks in Sport: The Efficacy of EMDR With Graded Exposure" — *J. EMDR Practice and Research*, 11(2), 96-110 — Golfeur professionnel de 58 ans souffrant de yips au putting depuis 11 ans. Après EMDR + exposition graduée, tous les symptômes diminuent significativement en entraînement et en compétition.
+- **van Wensen, E. et al. (2024)** — "An EMDR-Based Intervention for the 'Golfers' Yips': A Case Series" — *Sports Psychiatry*, 3(1), 23-29 — 7 golfeurs atteints de yips traités par EMDR en 1-2 séances. Amélioration chez 6/7 (p = 0,04), performance +20% en moyenne. L'anxiété anticipatoire joue un rôle crucial dans les yips.
+
+**Statut recherche :** 🔄 EN COURS (4 études dont 2 directes sur golfeurs/yips + 1 golfeuses — niveau de preuve modéré mais cohérent et très pertinent)
 
 ---
 
@@ -396,7 +434,10 @@
 - **⭐ Terry et al. (2020)** — "Effects of music in exercise and sport: A meta-analytic review" — *Psychological Bulletin* — MÉTA-ANALYSE de 139 études (3 599 participants) : musique améliore l'affect positif (g=0.48), la performance (g=0.31), réduit l'effort perçu (g=0.22). Tempos rapides + musique auto-sélectionnée = plus efficaces. [PubMed](https://pubmed.ncbi.nlm.nih.gov/31804098/)
 - **Thaut, McIntosh & Hoemberg (2015)** — "Neurobiological foundations of neurologic music therapy: rhythmic entrainment and the motor system" — *Frontiers in Psychology* — Le rythme auditif = "fonction forçante" qui optimise TOUS les paramètres du contrôle moteur (timing, spatial, force). Connexions fibreuses directes système auditif → centres moteurs. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4344110/)
 
-**Statut recherche :** 🔄 EN COURS (2 études dont 1 méta-analyse de référence — fondement de la "routine pré-shot musicale")
+*Musique pré-tâche et arousal :*
+- **Karageorghis, C.I. & Priest, D.-L. (2012)** — "Music in the Exercise Domain: A Review and Synthesis (Part I)" — *International Review of Sport and Exercise Psychology*, 5(1), 44-66 — La musique pré-tâche optimise l'éveil (arousal), facilite l'imagerie liée à la tâche et améliore la performance. La musique sélectionnée selon ses qualités motivationnelles amplifie l'impact positif. Application directe à la routine pré-shot au golf.
+
+**Statut recherche :** 🔄 EN COURS (3 études dont 1 méta-analyse de référence — fondement scientifique de la "routine pré-shot musicale")
 
 ---
 
@@ -458,7 +499,12 @@
 - `Module 1 Adaptabilité & Attitude` — Exemples top 5 mondial (Scheffler, McIlroy, Rahm, Hovland, Schauffele), "si l'attitude vacille, le jeu suit"
 - `Doriane Pin (F1 Academy)` — Mental d'exception sous pression extrême, intention
 
-**Statut recherche :** ⬜ À FAIRE
+**🔬 Études scientifiques clés :**
+- **Nieuwenhuys, A. & Oudejans, R.R.D. (2012)** — "Anxiety and perceptual-motor performance: toward an integrated model" — *Psychological Research*, 76, 747-759 — L'anxiété compétitive provoque un déplacement de l'attention des processus top-down vers des processus bottom-up = bascule du SNA vers le mode sympathique (fight-or-flight). Trois niveaux où l'anxiété perturbe la performance.
+- **McKay, J.M. et al. (1997)** — "Psychophysiological stress in elite golfers during practice and competition" — *Australian J. Science and Medicine in Sport*, 29(2), 55-61 — 15 golfeurs professionnels PGA : élévation significative du cortisol, de la FC, de l'anxiété cognitive et somatique en compétition vs entraînement. Confirmation de la dysrégulation du SNA en contexte de tournoi.
+- **Oudejans, R.R.D. et al. (2011)** — "Thoughts and attention of athletes under pressure: skill-focus or performance worries?" — *Anxiety, Stress, & Coping*, 24(1), 59-73 — 70 athlètes experts : sous pression, 25,9% de ruminations anxieuses vs 4,1% d'attention à l'exécution motrice. Le "mode survie" = ruminations (neuroception de danger) plutôt qu'hyper-attention au mouvement.
+
+**Statut recherche :** 🔄 EN COURS (3 études — pression compétitive et dysrégulation SNA documentées, étude directe sur golfeurs PGA)
 
 ---
 
@@ -497,7 +543,12 @@
 - `Module 1 Adaptabilité & Attitude` — Attitude neutre = absence de jugement, observer-noter-avancer. Zéro interférence mentale, aucune pensée parasite, 100% dans l'instant
 - `Script YouTube π58™` — "Vous surréfléchissez au lieu d'exécuter" = Self 1 qui prend le dessus
 
-**Statut recherche :** ⬜ À FAIRE
+**🔬 Études scientifiques clés :**
+- **⭐ Hatzigeorgiadis, A. et al. (2011)** — "Self-Talk and Sports Performance: A Meta-Analysis" — *Perspectives on Psychological Science*, 6(4), 348-356 — Méta-analyse de 32 études : effet positif modéré du self-talk (ES = 0,48). Plus efficace pour les tâches motrices fines (putting) que grossières. Le self-talk instructionnel est supérieur au motivationnel pour les habiletés de précision.
+- **Hatzigeorgiadis, A. et al. (2009)** — "Mechanisms underlying the self-talk-performance relationship" — *Psychology of Sport and Exercise*, 10(1), 186-192 — Le self-talk motivationnel augmente la confiance en soi et réduit l'anxiété cognitive, médiant l'amélioration de la performance. Le dialogue interne positif transforme le théâtre intérieur en réduisant l'interférence anxieuse.
+- **Theodorakis, Y. et al. (2000)** — "The effects of motivational versus instructional self-talk on improving motor performance" — *The Sport Psychologist*, 14(3), 253-272 — Le self-talk instructionnel améliore la précision ; le motivationnel favorise l'endurance/force. Pour le golf (précision) : self-talk instructionnel ("tempo doux", "regard sur la cible") plutôt que purement motivationnel.
+
+**Statut recherche :** 🔄 EN COURS (3 études dont 1 méta-analyse — le self-talk est bien documenté, le lien Self 1/Self 2 avec la neurobiologie reste un GAP)
 
 ---
 
@@ -534,7 +585,10 @@
 - **⭐ Craven et al. (2022)** — "Effects of Acute Sleep Loss on Physical Performance: Systematic Review and Meta-Analysis" — *Sports Medicine* — MÉTA-ANALYSE de 69 publications : privation de sommeil = déclin moyen de 7,56%. Les sports de PRÉCISION (skill-based) sont les PLUS vulnérables = **-21%**. Performance se détériore de 0,4% par heure d'éveil supplémentaire. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9584849/)
 - **Charest & Grandner (2020)** — "Sleep and Athletic Performance: Impacts on Physical, Mental Performance, Injury Risk, Recovery, Mental Health" — *Sleep Medicine Clinics* — L'extension de sommeil améliore les temps de réaction de 15%. Le sommeil profond bénéficie au cortex préfrontal (décision stratégique). Le NREM = consolidation habiletés motrices. Le REM améliore la résolution créative de +40%. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9960533/)
 
-**Statut recherche :** 🔄 EN COURS (2 études majeures dont 1 méta-analyse — le golf = sport de précision = catégorie la PLUS impactée par le manque de sommeil)
+*Consolidation motrice dépendante du sommeil :*
+- **⭐ Walker, M.P. et al. (2003)** — "Dissociable stages of human memory consolidation and reconsolidation" — *Nature*, 425(6958), 616-620 — Le sommeil déclenche ~20% de gain en vitesse motrice sans perte de précision, corrélant avec le sommeil lent profond (début de nuit) et le REM (fin de nuit). La consolidation motrice dépendante du sommeil est fondamentale pour l'apprentissage du swing.
+
+**Statut recherche :** 🔄 EN COURS (3 études majeures dont 1 méta-analyse + 1 Nature — le golf = sport de précision = catégorie la PLUS impactée par le manque de sommeil)
 
 ---
 
@@ -569,7 +623,12 @@
 - `#ostéopathie (langue au palais)` — Respiration nasale → oxyde nitrique ↑ → circulation cérébrale ↑, combiné avec intention = "booster de motivation"
 - `π58/Routines_mentales` — Protocoles : respiration 4-7-8, intention du jour, image mentale de puissance, silence/ancrage
 
-**Statut recherche :** ⬜ À FAIRE
+**🔬 Études scientifiques clés :**
+- **⭐ Lehrer, P.M., Vaschillo, E. et al. (2003)** — "Heart rate variability biofeedback increases baroreflex gain and peak expiratory flow" — *Psychosomatic Medicine*, 65(5), 796-805 — Étude fondatrice : le biofeedback de VFC à la fréquence de résonance (~0,1 Hz) renforce le gain du baroréflexe — mécanisme central de régulation du SNA via le nerf vague. Directement applicable à la gestion du stress compétitif au golf.
+- **Lagos, L. et al. (2008)** — "Heart Rate Variability Biofeedback as a Strategy for Dealing with Competitive Anxiety: A Case Study" — *Biofeedback*, 36(3), 109-115 — Intervention HRVB chez un golfeur de 14 ans : 10 sessions d'entraînement respiratoire à 0,1 Hz. Augmentations significatives de la VFC et réduction notable de l'anxiété compétitive par stimulation vagale.
+- **Lagos, L. et al. (2011)** — "Virtual Reality-Assisted Heart Rate Variability Biofeedback as a Strategy to Improve Golf Performance: A Case Study" — *Biofeedback*, 39(1), 15-20 — Après HRVB + réalité virtuelle, le golfeur atteint son record personnel et un score moyen de 15 coups inférieur à la saison précédente. La régulation respiratoire via le nerf vague produit des améliorations cliniquement significatives au golf.
+
+**Statut recherche :** 🔄 EN COURS (3 études dont 2 directes sur golfeurs — biofeedback respiratoire bien documenté, études directes golf = rares mais convaincantes)
 
 ---
 
@@ -651,7 +710,12 @@
 - L'EFT peut traiter l'empreinte émotionnelle de la pression parentale (même chez l'adulte — les patterns persistent)
 - Le préparateur mental golf a un rôle de MÉDIATEUR entre le jeune, ses parents et son coach technique
 
-**Statut recherche :** 🔄 EN COURS (7 études + 1 documentaire + IRBMS — à approfondir avec Harwood, Smoll & Smith)
+*Expertise parentale et pression (ajout) :*
+- **Harwood, C.G. & Knight, C.J. (2015)** — "Parenting in youth sport: A position paper on parenting expertise" — *Psychology of Sport and Exercise*, 16(1), 24-35 — Six postulats définissant l'expertise parentale. Les parents qui échouent à réguler leurs émotions créent une atmosphère de menace (neuroception de danger) compromettant le développement et la performance.
+- **Lauer, L. et al. (2010)** — "Parental behaviors that affect junior tennis player development" — *Psychology of Sport and Exercise*, 11(6), 487-496 — Comportements parentaux négatifs (critiques, sur-pression, obsession victoire) = environnement toxique. Les parents utilisant l'enfant comme véhicule de leur ambition génèrent une anxiété chronique destructrice.
+- **Tofler, I.R., Knapp, P.K. & Drell, M.J. (1998)** — "The achievement by proxy spectrum in youth sports" — *Child and Adolescent Psychiatric Clinics of North America*, 7(4), 803-820 — Article fondateur définissant le spectre ABPD en 4 stades. Les parents projettent leurs besoins narcissiques sur l'enfant-athlète, créant une neuroception permanente de danger où la sécurité relationnelle est conditionnée à la performance.
+
+**Statut recherche :** 🔄 EN COURS (10 études + 1 documentaire + IRBMS — branche très riche, Harwood et Tofler ajoutés)
 
 ---
 
@@ -683,7 +747,12 @@
 **🐻 Sources Bear de Raymond :**
 - `Module 1 Adaptabilité & Attitude` — Adaptabilité = premier pilier π58™, attitude maîtrisée, "un joueur peut avoir le meilleur swing du monde, si son attitude vacille, son jeu suivra"
 
-**Statut recherche :** ⬜ À FAIRE
+**🔬 Études scientifiques clés :**
+- **⭐ Ericsson, K.A., Krampe, R.T. & Tesch-Römer, C. (1993)** — "The role of deliberate practice in the acquisition of expert performance" — *Psychological Review*, 100(3), 363-406 — Article fondateur : les différences d'expertise correspondent aux quantités accumulées de pratique délibérée (~10 000 heures). La rigueur disciplinée et soutenue est le facteur déterminant, au-delà du talent inné.
+- **Macnamara, B.N. et al. (2016)** — "The relationship between deliberate practice and performance in sports: A meta-analysis" — *Perspectives on Psychological Science*, 11(3), 333-350 — Méta-analyse : 18% de la variance expliquée par la pratique délibérée globalement, mais seulement 1% chez les élites. La pratique doit être complétée par d'autres facteurs (qualité d'entraînement, préparation mentale, récupération).
+- **Ericsson, K.A. & Harwell, K.W. (2019)** — "Deliberate practice and proposed limits on the effects of practice" — *Frontiers in Psychology*, 10, Article 2396 — L'effet cumulé réel nécessite non une accumulation d'heures brutes mais une qualité de pratique individualisée, guidée, visant les points faibles. La structure et l'intentionnalité produisent l'excellence.
+
+**Statut recherche :** 🔄 EN COURS (3 études dont 1 méta-analyse — pratique délibérée bien documentée, lien neuroplasticité-adaptation à explorer)
 
 ---
 
@@ -719,7 +788,12 @@
 - `Neurosciences Surf → Golf` — Visualisation surf vagues géantes = visualisation parcours golf coup par coup
 - `π58/Routines_mentales` — Intention du jour, image mentale de puissance, écriture intuitive
 
-**Statut recherche :** ⬜ À FAIRE
+**🔬 Études scientifiques clés :**
+- **⭐ Vine, S.J., Moore, L.J. & Wilson, M.R. (2011)** — "Quiet Eye Training Facilitates Competitive Putting Performance in Elite Golfers" — *Frontiers in Psychology*, 2, Article 8 — 22 golfeurs d'élite (handicap 2,7) : l'entraînement Quiet Eye maintient une fixation oculaire plus longue, protégeant la performance contre l'anxiété. Bénéfices transférés du labo à la compétition réelle. Élément essentiel de la routine pré-shot.
+- **⭐ Rupprecht, A.G.O. et al. (2021)** — "The Effectiveness of Pre-Performance Routines in Sports: A Meta-Analysis" — *International Review of Sport and Exercise Psychology*, 17(1), 39-64 — Méta-analyse de 112 tailles d'effet : les routines pré-performance montrent un effet significatif sous faible pression (g = 0,64) et sous pression élevée (g = 0,70), indépendamment de l'âge, du sexe et du niveau. Validation scientifique des routines pré-shot.
+- **Cotterill, S.T., Sanders, R. & Collins, D. (2010)** — "Developing Effective Pre-Performance Routines in Golf: Why Don't We Ask the Golfer?" — *J. Applied Sport Psychology*, 22(1), 51-64 — 6 golfeurs internationaux : 9 thèmes majeurs dont allocation de l'attention, habiletés psychologiques, sélection du coup. Nécessité d'individualiser les routines plutôt qu'imposer un modèle universel.
+
+**Statut recherche :** 🔄 EN COURS (3 études dont 1 méta-analyse — routines pré-shot et Quiet Eye bien documentés au golf)
 
 ---
 
@@ -804,7 +878,12 @@
 - La fenêtre de tolérance (Siegel) = la zone où le cortex préfrontal collabore avec les systèmes automatiques au lieu de les saboter
 - "Vous surréfléchissez au lieu d'exécuter" → TOUTE la promesse du π58™ en une phrase
 
-**Statut recherche :** 🔄 EN COURS (10 études — reinvestment + focus attentionnel bien documentés, études directes sur le golf trouvées)
+*Théories fondatrices du choking :*
+- **⭐ Masters, R.S.W. (2008)** — "The theory of reinvestment" — *International Review of Sport and Exercise Psychology*, 1(2), 160-183 — Formalise la théorie du reinvestment : les processus moteurs automatisés sont perturbés quand le sujet reinvestit du savoir déclaratif. Au golf, les joueurs à score élevé sur l'échelle de reinvestment sont les seuls à subir une dégradation sous pression.
+- **⭐ Beilock, S.L. & Carr, T.H. (2001)** — "On the fragility of skilled performance: What governs choking under pressure?" — *J. Experimental Psychology: General*, 130(4), 701-725 — Étude de référence : le putting expert est encodé sous forme procédurale. Le choking survient quand l'attention consciente dirigée vers des compétences procéduralisées active inutilement le cortex préfrontal.
+- **⭐ Dietrich, A. (2003)** — "Functional neuroanatomy of altered states of consciousness: The transient hypofrontality hypothesis" — *Consciousness and Cognition*, 12(2), 231-256 — Tous les états de flow partagent l'hypofrontalité transitoire (désactivation temporaire du cortex préfrontal). L'hyperactivation préfrontale (suranalyse, rumination) empêche le flow et provoque le choking.
+
+**Statut recherche :** 🔬 SOLIDE (13 études — reinvestment + focus attentionnel + hypofrontalité + études directes golf = branche la mieux documentée du π58™)
 
 ---
 
@@ -967,7 +1046,16 @@ Nerf ophtalmique (V1)          Nerf vague (X)
 - **Morales-Luque et al. (2025)** — "Mapping the Neurophysiological Link Between Voice and Autonomic Function: A Scoping Review" — *Biology (Basel)* — 4 axes : synchronisation autonome pendant vocalisation en groupe, modulation du tonus par le rythme vocal, interaction voix-SNA sous stress, couplage physiologique. La voix du préparateur mental influence DIRECTEMENT le tonus vagal du joueur. [DOI](https://doi.org/10.3390/biology14101382)
 - **Piatek et al. (2024)** — "Heart Rate Variability in a Vocal Stress Test" — *Journal of Voice* — Corrélation significative entre fonction vocale objective et paramètres HRV. Voix altérée = prédominance sympathique accrue. [DOI](https://doi.org/10.1016/j.jvoice.2024.07.019)
 
-**Statut recherche :** 🔄 EN COURS (5 études dont 1 méta-analyse voix/stress, 1 étude directe pupillométrie/putting — corrélation VFC↔pupille↔voix confirmée scientifiquement)
+*Pupillométrie cognitive au golf :*
+- **Campbell, M.J. et al. (2019)** — "Pupillometry during golf putting: A new window on the cognitive mechanisms underlying quiet eye" — *Sport, Exercise, and Performance Psychology*, 8(1), 53-62 — La dilatation pupillaire (reflet de l'activité sympathique) varie selon l'expertise et la difficulté au putting. Les golfeurs experts présentent des patterns pupillaires distincts liés à un meilleur contrôle attentionnel. La pupille = biomarqueur visible de l'état autonomique.
+
+*Quiet Eye et régulation SNA :*
+- **Vine, S.J. et al. (2011)** — "Quiet eye training facilitates competitive putting performance in elite golfers" — *Frontiers in Psychology*, 2, Article 8 — Sous pression, le groupe entraîné maintient une fixation oculaire de 2794 ms vs 1404 ms. Le comportement du regard = indicateur visible de la régulation du SNA. Quiet Eye long = activation ventrale vagale ; regard erratique = bascule sympathique.
+
+*Voix et SNA :*
+- **Van Puyvelde, M. et al. (2018)** — "Voice stress analysis: A new framework for voice and effort in human performance" — *Frontiers in Psychology*, 9, Article 1994 — Modèle MoVE : la fréquence fondamentale (F0) et le jitter vocal fournissent des indices sur l'activation du SNA. La voix = biomarqueur non invasif de l'état autonomique, permettant de détecter stress, fatigue et niveau d'activation — "tableau de bord" vocal du SNA.
+
+**Statut recherche :** 🔄 EN COURS (8 études dont 1 méta-analyse voix/stress, 2 études directes pupillométrie/putting, corrélation VFC↔pupille↔voix confirmée — branche très riche)
 
 ---
 
@@ -1176,7 +1264,10 @@ C'est une méthode de **libération du système moteur inconscient**.
 
 > **Synthèse slow motion** : Ces vidéos YouTube en slow motion révèlent ce que le système moteur inconscient (Self 2) fait naturellement : la chaîne cinétique sol→hanches→tronc→épaules→bras→club est une séquence AUTOMATIQUE que le cortex préfrontal ne peut pas contrôler consciemment. Le slow motion rend VISIBLE ce que la Branche 19 explique théoriquement.
 
-**Statut recherche :** 🔬 SOLIDE (7 études dont 3 directement liées au golf, 1 expérience historique Libet, cadre théorique complet Bernstein→Cisek→Beilock)
+*Décomposition de la variabilité motrice :*
+- **Müller, H. & Sternad, D. (2004)** — "Decomposition of variability in the execution of goal-oriented tasks" — *J. Experimental Psychology: Human Perception and Performance*, 30(1), 212-233 — La variabilité motrice se décompose en trois composantes (Noise, Tolerance, Covariation). Les experts n'éliminent pas la variabilité mais la canalisent intelligemment. Formalise mathématiquement la "répétition sans répétition" de Bernstein.
+
+**Statut recherche :** 🔬 SOLIDE (8 études dont 3 directement liées au golf, 1 expérience historique Libet, cadre théorique complet Bernstein→Cisek→Beilock→Müller)
 
 ---
 
@@ -1363,7 +1454,10 @@ Le scan corporel n'est pas une relaxation — c'est un ENTRAÎNEMENT INTÉROCEPT
 - `Routines mentales π58™` — Respiration 4-7-8, intention du jour, image mentale de puissance, silence/ancrage, écriture intuitive
 - `Ostéopathie / Langue au palais` — Réduit le DMN (réseau mode par défaut) → facilite le flow = forme de méditation corporelle
 
-**Statut recherche :** 🔬 SOLIDE (8 études dont 1 spécifique golf/mindfulness, 2 PNAS mind blanking, cadre théorique hypofrontalité + body scan, appuyé par 3 méta-analyses du rapport principal)
+*Revue systématique mindfulness & sport :*
+- **Noetel, M. et al. (2019)** — "Mindfulness and acceptance approaches to sporting performance enhancement: A systematic review" — *International Review of Sport and Exercise Psychology*, 12(1), 139-175 — Revue systématique de 66 études (n = 3908 athlètes). Les interventions de pleine conscience améliorent la gestion attentionnelle, la régulation émotionnelle et réduisent l'anxiété compétitive. Valide l'intégration de la méditation comme voie d'accès au flow, avec besoin d'un protocole structuré.
+
+**Statut recherche :** 🔬 SOLIDE (9 études dont 1 spécifique golf/mindfulness, 2 PNAS mind blanking, 1 revue systématique 66 études, cadre théorique hypofrontalité + body scan, appuyé par 3 méta-analyses du rapport principal)
 
 ---
 
