@@ -11,16 +11,18 @@
     <meta property="og:description" content="Architecte Golf Neuro Performance — Protocole π58™">
     <meta property="og:locale" content="fr_CH">
 
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <title>NeuroGolfPerformance | Raymond Perruchoud</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <noscript><style>.fade-in{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
     <a href="#main-content" class="skip-link">Aller au contenu principal</a>
     <header class="header">
-        <nav class="nav">
+        <nav class="nav" aria-label="Navigation principale">
             <a href="#" class="nav-logo">π58</a>
             <ul class="nav-menu" id="nav-menu">
                 <li><a href="#about">À propos</a></li>
@@ -47,7 +49,7 @@
         <section id="about" class="section fade-in">
             <h2>À propos</h2>
             <div class="about-content">
-                <div class="about-photo">
+                <div class="about-photo" aria-hidden="true">
                     <span>Photo</span>
                 </div>
                 <div class="about-text">
@@ -87,24 +89,24 @@
             <h2>Me contacter</h2>
             <div class="contact-links">
                 <a href="https://www.instagram.com/neuro_pi58_golf_performance/" target="_blank" rel="noopener noreferrer" class="contact-link">
-                    Instagram
+                    Instagram <span class="sr-only">(nouvelle fenêtre)</span>
                 </a>
                 <a href="https://www.youtube.com/@NeuroGolfPerformance" target="_blank" rel="noopener noreferrer" class="contact-link">
-                    YouTube
+                    YouTube <span class="sr-only">(nouvelle fenêtre)</span>
                 </a>
             </div>
             <form class="contact-form">
                 <div class="contact-field">
-                    <label for="name" class="contact-label">Nom</label>
-                    <input type="text" id="name" name="name" class="contact-input" required>
+                    <label for="name" class="contact-label">Nom <abbr title="obligatoire" aria-label="obligatoire">*</abbr></label>
+                    <input type="text" id="name" name="name" class="contact-input" required aria-required="true">
                 </div>
                 <div class="contact-field">
-                    <label for="email" class="contact-label">Email</label>
-                    <input type="email" id="email" name="email" class="contact-input" required>
+                    <label for="email" class="contact-label">Email <abbr title="obligatoire" aria-label="obligatoire">*</abbr></label>
+                    <input type="email" id="email" name="email" class="contact-input" required aria-required="true">
                 </div>
                 <div class="contact-field">
-                    <label for="message" class="contact-label">Message</label>
-                    <textarea id="message" name="message" class="contact-input contact-textarea" rows="5" required></textarea>
+                    <label for="message" class="contact-label">Message <abbr title="obligatoire" aria-label="obligatoire">*</abbr></label>
+                    <textarea id="message" name="message" class="contact-input contact-textarea" rows="5" required aria-required="true"></textarea>
                 </div>
                 <button type="submit" class="btn">Envoyer</button>
             </form>
@@ -113,9 +115,9 @@
 
     <footer class="footer">
         <div class="footer-links">
-            <a href="https://www.instagram.com/neuro_pi58_golf_performance/" target="_blank" rel="noopener noreferrer">Instagram</a>
-            <a href="https://www.youtube.com/@NeuroGolfPerformance" target="_blank" rel="noopener noreferrer">YouTube</a>
-            <a href="https://github.com/laboperruchoud-png" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.instagram.com/neuro_pi58_golf_performance/" target="_blank" rel="noopener noreferrer">Instagram <span class="sr-only">(nouvelle fenêtre)</span></a>
+            <a href="https://www.youtube.com/@NeuroGolfPerformance" target="_blank" rel="noopener noreferrer">YouTube <span class="sr-only">(nouvelle fenêtre)</span></a>
+            <a href="https://github.com/laboperruchoud-png" target="_blank" rel="noopener noreferrer">GitHub <span class="sr-only">(nouvelle fenêtre)</span></a>
         </div>
         <p class="footer-copy">&copy; 2026 Raymond Perruchoud — Neuro π58™ Golf Performance</p>
     </footer>

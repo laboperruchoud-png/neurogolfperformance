@@ -15,6 +15,18 @@
     top: 1rem;
 }
 
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
 /* ===== Reset ===== */
 *, *::before, *::after {
     box-sizing: border-box;
@@ -319,6 +331,11 @@ a:hover { color: var(--color-accent); }
     color: var(--color-text-muted);
 }
 
+.contact-label abbr[title] {
+    color: var(--color-accent);
+    text-decoration: none;
+}
+
 .contact-input {
     padding: 0.5rem 1rem;
     background-color: var(--color-bg-secondary);
@@ -330,8 +347,9 @@ a:hover { color: var(--color-accent); }
 }
 
 .contact-input:focus {
-    outline: none;
     border-color: var(--color-accent);
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
 }
 
 .contact-textarea {
@@ -362,7 +380,6 @@ a:hover { color: var(--color-accent); }
     font-size: 0.75rem;
     color: var(--color-text-muted);
     border-top: 1px solid var(--color-border);
-    opacity: 0.7;
 }
 
 .footer-links {
@@ -387,6 +404,13 @@ a:hover { color: var(--color-accent); }
 .fade-in.visible {
     opacity: 1;
     transform: translateY(0);
+}
+
+@media (scripting: none) {
+    .fade-in {
+        opacity: 1;
+        transform: none;
+    }
 }
 
 /* ===== Focus ===== */
