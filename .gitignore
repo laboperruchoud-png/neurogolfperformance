@@ -1,2 +1,6 @@
 .DS_Store
 *.local.md
+
+# Config locale Claude Code
+.claude/
+ACCESSIBILITY-FIXES.md
